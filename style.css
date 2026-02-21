@@ -1,0 +1,10 @@
+.text-inapoi {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    width: 100%;
+}
+
+.text {
+    text-align: center;
+}
